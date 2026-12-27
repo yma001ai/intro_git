@@ -3,3 +3,6 @@
 gitの練習を始めます
 
 テストを始めます
+
+・git add
+・git commit
