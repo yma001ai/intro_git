@@ -6,3 +6,4 @@ Git commit
 2
 3
 4
+Git diff
